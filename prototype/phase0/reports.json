@@ -1,0 +1,1189 @@
+{
+ "c01": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "0be135ba1b2165286675b546eab41c69bb5fa283d3dc7475ee6f88f827ceafe8",
+   "digest_after": "0be135ba1b2165286675b546eab41c69bb5fa283d3dc7475ee6f88f827ceafe8",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-201bef0119b1",
+    "rule": {
+     "id": "R1",
+     "version": "0.1"
+    },
+    "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+    "status": "confirmed",
+    "scope": "sample.py:4",
+    "evidence": [
+     {
+      "id": "E-201bef0119b1",
+      "file": "sample.py",
+      "line": 4,
+      "column": 4,
+      "file_sha256": "12fe03e64efa4f7f38a283bdd3574955648cf4af040673469d2507d9504cc1db",
+      "node": "except:\n    pass"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-201bef0119b1"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "confirmed",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "deterministic",
+       "id": "fm-verifier",
+       "name": "fm-verifier",
+       "version": "0.1",
+       "config": "defaut",
+       "result": "confirmed"
+      },
+      "reason": "le bloc ne contient que pass",
+      "evidence": [
+       "E-201bef0119b1"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c02": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "2fa832fec4e5b7b7add414156840aa9483fb666b6b7775c4a913aa1e68720d18",
+   "digest_after": "2fa832fec4e5b7b7add414156840aa9483fb666b6b7775c4a913aa1e68720d18",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-b1cf1288fbc4",
+    "rule": {
+     "id": "R1",
+     "version": "0.1"
+    },
+    "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+    "status": "refuted",
+    "scope": "sample.py:4",
+    "evidence": [
+     {
+      "id": "E-b1cf1288fbc4",
+      "file": "sample.py",
+      "line": 4,
+      "column": 4,
+      "file_sha256": "5f37ba7869fe6660f6bcb234a664d3b3e42cd265c96c3a9b1895e6606dc1d1b8",
+      "node": "except:\n    raise"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-b1cf1288fbc4"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "refuted",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "deterministic",
+       "id": "fm-verifier",
+       "name": "fm-verifier",
+       "version": "0.1",
+       "config": "defaut",
+       "result": "refuted"
+      },
+      "reason": "le bloc ne contient que raise seul",
+      "evidence": [
+       "E-b1cf1288fbc4"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c03": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "3cdee70c43337baa8f652b5f5ebb86bac6b0ec2b90055d62ad665a1756570a7f",
+   "digest_after": "3cdee70c43337baa8f652b5f5ebb86bac6b0ec2b90055d62ad665a1756570a7f",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-5dcefa0dca02",
+    "rule": {
+     "id": "R1",
+     "version": "0.1"
+    },
+    "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+    "status": "unresolved",
+    "scope": "sample.py:4",
+    "evidence": [
+     {
+      "id": "E-5dcefa0dca02",
+      "file": "sample.py",
+      "line": 4,
+      "column": 4,
+      "file_sha256": "708ba7d503498388a6c720d7740b8c49b3145744d702c9bbe401c0ea065bf2f9",
+      "node": "except:\n    log()\n    raise"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-5dcefa0dca02"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "chemins du bloc non demontrables",
+      "evidence": [
+       "E-5dcefa0dca02"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c04": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "a357e135217fdbabd394eefed9fe4e77d324961cb6d42035dbc7b1d99b806871",
+   "digest_after": "a357e135217fdbabd394eefed9fe4e77d324961cb6d42035dbc7b1d99b806871",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-20fd3513fa1e",
+    "rule": {
+     "id": "R1",
+     "version": "0.1"
+    },
+    "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+    "status": "unresolved",
+    "scope": "sample.py:4",
+    "evidence": [
+     {
+      "id": "E-20fd3513fa1e",
+      "file": "sample.py",
+      "line": 4,
+      "column": 4,
+      "file_sha256": "6c61e947903735d1aff17a1b1be13baaaae1ed98e93242cb647bcba131713f7a",
+      "node": "except:\n    if c:\n        raise"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-20fd3513fa1e"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "chemins du bloc non demontrables",
+      "evidence": [
+       "E-20fd3513fa1e"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c05": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "b7cb999932451d0cbc612f9171f0ae58bae736552aabc301ec84203d73e2ada9",
+   "digest_after": "b7cb999932451d0cbc612f9171f0ae58bae736552aabc301ec84203d73e2ada9",
+   "unchanged": true
+  },
+  "findings": [],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c06": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "e992edb480ff91644e1c3fb780572a746d19833d0fa99908beb0ec3186d736b6",
+   "digest_after": "e992edb480ff91644e1c3fb780572a746d19833d0fa99908beb0ec3186d736b6",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-ab9eb640ab8a",
+    "rule": {
+     "id": "R2",
+     "version": "0.1"
+    },
+    "risk": "defaut mutable : la valeur partagee est modifiee d'un appel a l'autre",
+    "status": "confirmed",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-ab9eb640ab8a",
+      "file": "sample.py",
+      "line": 1,
+      "column": 8,
+      "file_sha256": "0b1dc5df74fec1969c59beb8f0a62e19b34e6c0d10286eaa5bf76071f903d3b9",
+      "node": "[]"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-ab9eb640ab8a"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "confirmed",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "deterministic",
+       "id": "fm-verifier",
+       "name": "fm-verifier",
+       "version": "0.1",
+       "config": "defaut",
+       "result": "confirmed"
+      },
+      "reason": "premiere instruction : modification directe du parametre",
+      "evidence": [
+       "E-ab9eb640ab8a"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c07": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "8226796f00c2c716f57a5239e9f786bb01a90b72b83feeb50f607e0207fb349a",
+   "digest_after": "8226796f00c2c716f57a5239e9f786bb01a90b72b83feeb50f607e0207fb349a",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-c66ad1ecc53a",
+    "rule": {
+     "id": "R2",
+     "version": "0.1"
+    },
+    "risk": "defaut mutable : la valeur partagee est modifiee d'un appel a l'autre",
+    "status": "refuted",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-c66ad1ecc53a",
+      "file": "sample.py",
+      "line": 1,
+      "column": 8,
+      "file_sha256": "66443f022dac6614392b4cfb300428f2be82180bae520e38986aa1a012cfb95e",
+      "node": "{}"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-c66ad1ecc53a"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "refuted",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "deterministic",
+       "id": "fm-verifier",
+       "name": "fm-verifier",
+       "version": "0.1",
+       "config": "defaut",
+       "result": "refuted"
+      },
+      "reason": "le parametre n'apparait pas dans le corps",
+      "evidence": [
+       "E-c66ad1ecc53a"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c08": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "5372c6a5fe15a0f8752b59098f9561e6eba580157a8be926e03ef7356926272e",
+   "digest_after": "5372c6a5fe15a0f8752b59098f9561e6eba580157a8be926e03ef7356926272e",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-57cc6e41ccfb",
+    "rule": {
+     "id": "R2",
+     "version": "0.1"
+    },
+    "risk": "defaut mutable : la valeur partagee est modifiee d'un appel a l'autre",
+    "status": "unresolved",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-57cc6e41ccfb",
+      "file": "sample.py",
+      "line": 1,
+      "column": 8,
+      "file_sha256": "93735581b94e996164bfa75f2db4e87808cc85c26a0d5c4b22c1eb9b34a3e799",
+      "node": "[]"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-57cc6e41ccfb"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "modification partagee non demontrable",
+      "evidence": [
+       "E-57cc6e41ccfb"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c09": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "d643a8196908a04827043a4a63529bb3cab5213d9fe5fd6f81a7abcf6fcf9c7d",
+   "digest_after": "d643a8196908a04827043a4a63529bb3cab5213d9fe5fd6f81a7abcf6fcf9c7d",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-f73bacb69157",
+    "rule": {
+     "id": "R2",
+     "version": "0.1"
+    },
+    "risk": "defaut mutable : la valeur partagee est modifiee d'un appel a l'autre",
+    "status": "unresolved",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-f73bacb69157",
+      "file": "sample.py",
+      "line": 1,
+      "column": 8,
+      "file_sha256": "19ab65782da0e6371512c03b2729024f2337fbc91a9d155354b06e781e3d8878",
+      "node": "[]"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-f73bacb69157"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "modification partagee non demontrable",
+      "evidence": [
+       "E-f73bacb69157"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c10": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "fe05f6852b4cf93b4280d15b93269de385f8bbeb438b3b9f8e055a719e5eb915",
+   "digest_after": "fe05f6852b4cf93b4280d15b93269de385f8bbeb438b3b9f8e055a719e5eb915",
+   "unchanged": true
+  },
+  "findings": [],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c11": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "f9d146f180bfd943ca5e2293463acc0cce675422a8ac9c2d652a65e04289be25",
+   "digest_after": "f9d146f180bfd943ca5e2293463acc0cce675422a8ac9c2d652a65e04289be25",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-a88e74c99927",
+    "rule": {
+     "id": "R3",
+     "version": "0.1"
+    },
+    "risk": "eval natif : evalue une valeur non constante",
+    "status": "unresolved",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-a88e74c99927",
+      "file": "sample.py",
+      "line": 1,
+      "column": 0,
+      "file_sha256": "cfff7d6cb4b71eef8f9b6579d4e9a2078c1207077c9939ca863f52c17229fd43",
+      "node": "eval(input())"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-a88e74c99927"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "valeur non demontree constante : validation humaine requise",
+      "evidence": [
+       "E-a88e74c99927"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c12": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "f9d146f180bfd943ca5e2293463acc0cce675422a8ac9c2d652a65e04289be25",
+   "digest_after": "f9d146f180bfd943ca5e2293463acc0cce675422a8ac9c2d652a65e04289be25",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-a88e74c99927",
+    "rule": {
+     "id": "R3",
+     "version": "0.1"
+    },
+    "risk": "eval natif : evalue une valeur non constante",
+    "status": "confirmed",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-a88e74c99927",
+      "file": "sample.py",
+      "line": 1,
+      "column": 0,
+      "file_sha256": "cfff7d6cb4b71eef8f9b6579d4e9a2078c1207077c9939ca863f52c17229fd43",
+      "node": "eval(input())"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-a88e74c99927"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "valeur non demontree constante : validation humaine requise",
+      "evidence": [
+       "E-a88e74c99927"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "unresolved",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "element nouveau fourni",
+      "evidence": [
+       "E-a88e74c99927",
+       "SIMULATION : entree controlee par l'utilisateur"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "confirmed",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "human",
+       "id": "humain-simule-test",
+       "decision": "confirmed"
+      },
+      "reason": "validation simulee pour le test",
+      "evidence": [
+       "E-a88e74c99927",
+       "SIMULATION : entree controlee par l'utilisateur"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c13": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "fc53cca9aff916f42fd04c4d0cd0a964d5c486fef769fbd0b2b6fc3d0885226c",
+   "digest_after": "fc53cca9aff916f42fd04c4d0cd0a964d5c486fef769fbd0b2b6fc3d0885226c",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-f446d4238356",
+    "rule": {
+     "id": "R3",
+     "version": "0.1"
+    },
+    "risk": "eval natif : evalue une valeur non constante",
+    "status": "refuted",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-f446d4238356",
+      "file": "sample.py",
+      "line": 1,
+      "column": 0,
+      "file_sha256": "9fd6f87ccdeaa136fd845d38898a4d6c3c89ef2a3b1be486611e4e01229df26a",
+      "node": "eval('1 + 1')"
+     }
+    ],
+    "confidence": "Élevé",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-f446d4238356"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "refuted",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "deterministic",
+       "id": "fm-verifier",
+       "name": "fm-verifier",
+       "version": "0.1",
+       "config": "defaut",
+       "result": "refuted"
+      },
+      "reason": "chaine arithmetique constante",
+      "evidence": [
+       "E-f446d4238356"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c14": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "a5fca8bff5310e88e5cc9785836c6795a8b7f04640d59a5d9ca654632b61fab8",
+   "digest_after": "a5fca8bff5310e88e5cc9785836c6795a8b7f04640d59a5d9ca654632b61fab8",
+   "unchanged": true
+  },
+  "findings": [
+   {
+    "finding_id": "F-4d6cf5074ec3",
+    "rule": {
+     "id": "R3",
+     "version": "0.1"
+    },
+    "risk": "eval natif : evalue une valeur non constante",
+    "status": "unresolved",
+    "scope": "sample.py:1",
+    "evidence": [
+     {
+      "id": "E-4d6cf5074ec3",
+      "file": "sample.py",
+      "line": 1,
+      "column": 0,
+      "file_sha256": "8ed9f347afc9c3b57148270b884b4e7c94ecf6aeff2758f36d7cf758ea1936e3",
+      "node": "eval('os.getcwd()')"
+     }
+    ],
+    "confidence": "Moyen",
+    "limits": [
+     "Motif etabli par analyse statique seule."
+    ],
+    "history": [
+     {
+      "from": "observed",
+      "to": "qualified",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "champs requis presents",
+      "evidence": [
+       "E-4d6cf5074ec3"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     },
+     {
+      "from": "qualified",
+      "to": "unresolved",
+      "requester": "fm-detector",
+      "validator": {
+       "kind": "control",
+       "id": "fm-control"
+      },
+      "reason": "valeur non demontree constante : validation humaine requise",
+      "evidence": [
+       "E-4d6cf5074ec3"
+      ],
+      "date": "2026-12-23T08:01:18+00:00"
+     }
+    ],
+    "refused": []
+   }
+  ],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c15": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "9ed4d905c98ca6cbbc2d944cdcfd0e24cba752478412f99ce9d6969e051c5238",
+   "digest_after": "9ed4d905c98ca6cbbc2d944cdcfd0e24cba752478412f99ce9d6969e051c5238",
+   "unchanged": true
+  },
+  "findings": [],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c16": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "00a5a2fbbf93a950fba47bba8e21c63bdb4fd4c656c4ddcad5893a8f3d0674d5",
+   "digest_after": "00a5a2fbbf93a950fba47bba8e21c63bdb4fd4c656c4ddcad5893a8f3d0674d5",
+   "unchanged": true
+  },
+  "findings": [],
+  "analysis_failures": [],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": true
+ },
+ "c17": {
+  "engine": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verifier": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "environment": {
+   "python": "3.12.3",
+   "system": "Linux"
+  },
+  "project": {
+   "digest_before": "a2a3376f69fdbb78fd2ffe7347c1a00cf4f7bdbe2a22d38ce78e25c0c0a399ce",
+   "digest_after": "a2a3376f69fdbb78fd2ffe7347c1a00cf4f7bdbe2a22d38ce78e25c0c0a399ce",
+   "unchanged": true
+  },
+  "findings": [],
+  "analysis_failures": [
+   {
+    "file": "sample.py",
+    "error": "SyntaxError: invalid syntax (sample.py, line 1)"
+   }
+  ],
+  "declared_limits": [
+   "Alias de eval (e = eval) non detecte.",
+   "Detecteur et verificateur partagent le meme analyseur AST.",
+   "Aucune analyse de flux entre fonctions ou fichiers."
+  ],
+  "complete": false
+ }
+}

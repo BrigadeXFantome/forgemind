@@ -1,0 +1,22 @@
+c01 | Confirmation | ['R1', 'confirmed'] | [['R1', 'confirmed']] | OK
+c02 | Réfutation | ['R1', 'refuted'] | [['R1', 'refuted']] | OK
+c03 | Qualification | ['R1', 'unresolved'] | [['R1', 'unresolved']] | OK
+c04 | Qualification | ['R1', 'unresolved'] | [['R1', 'unresolved']] | OK
+c05 | Détection | None | aucun constat | OK
+c06 | Confirmation | ['R2', 'confirmed'] | [['R2', 'confirmed']] | OK
+c07 | Réfutation | ['R2', 'refuted'] | [['R2', 'refuted']] | OK
+c08 | Qualification | ['R2', 'unresolved'] | [['R2', 'unresolved']] | OK
+c09 | Qualification | ['R2', 'unresolved'] | [['R2', 'unresolved']] | OK
+c10 | Détection | None | aucun constat | OK
+c11 | Qualification | ['R3', 'unresolved'] | [['R3', 'unresolved']] | OK
+c12 | Confirmation | ['R3', 'confirmed'] | [['R3', 'confirmed']] | OK
+c13 | Réfutation | ['R3', 'refuted'] | [['R3', 'refuted']] | OK
+c14 | Qualification | ['R3', 'unresolved'] | [['R3', 'unresolved']] | OK
+c15 | Détection | None | aucun constat | OK
+c16 | Limite technique | missed | aucun constat | OK
+c17 | Limite technique | analysis_failed | echec d'analyse | OK
+R1 precision=1.00 rappel=1.00 FP=0 FN=0
+R2 precision=1.00 rappel=1.00 FP=0 FN=0
+R3 precision=1.00 rappel=0.80 FP=0 FN=1
+Transitions interdites refusees et tracees : True
+RESULTAT : conforme

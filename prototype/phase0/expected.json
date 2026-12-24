@@ -1,0 +1,140 @@
+[
+ {
+  "case": "c01",
+  "expected": [
+   "R1",
+   "confirmed"
+  ],
+  "stage": "Confirmation",
+  "human_validation": false
+ },
+ {
+  "case": "c02",
+  "expected": [
+   "R1",
+   "refuted"
+  ],
+  "stage": "Réfutation",
+  "human_validation": false
+ },
+ {
+  "case": "c03",
+  "expected": [
+   "R1",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c04",
+  "expected": [
+   "R1",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c05",
+  "expected": null,
+  "stage": "Détection",
+  "human_validation": false
+ },
+ {
+  "case": "c06",
+  "expected": [
+   "R2",
+   "confirmed"
+  ],
+  "stage": "Confirmation",
+  "human_validation": false
+ },
+ {
+  "case": "c07",
+  "expected": [
+   "R2",
+   "refuted"
+  ],
+  "stage": "Réfutation",
+  "human_validation": false
+ },
+ {
+  "case": "c08",
+  "expected": [
+   "R2",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c09",
+  "expected": [
+   "R2",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c10",
+  "expected": null,
+  "stage": "Détection",
+  "human_validation": false
+ },
+ {
+  "case": "c11",
+  "expected": [
+   "R3",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c12",
+  "expected": [
+   "R3",
+   "confirmed"
+  ],
+  "stage": "Confirmation",
+  "human_validation": true
+ },
+ {
+  "case": "c13",
+  "expected": [
+   "R3",
+   "refuted"
+  ],
+  "stage": "Réfutation",
+  "human_validation": false
+ },
+ {
+  "case": "c14",
+  "expected": [
+   "R3",
+   "unresolved"
+  ],
+  "stage": "Qualification",
+  "human_validation": false
+ },
+ {
+  "case": "c15",
+  "expected": null,
+  "stage": "Détection",
+  "human_validation": false
+ },
+ {
+  "case": "c16",
+  "expected": "missed",
+  "stage": "Limite technique",
+  "human_validation": false
+ },
+ {
+  "case": "c17",
+  "expected": "analysis_failed",
+  "stage": "Limite technique",
+  "human_validation": false
+ }
+]

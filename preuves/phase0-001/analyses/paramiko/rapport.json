@@ -1,0 +1,1542 @@
+{
+ "engine": {
+  "name": "fm-detector",
+  "version": "0.1"
+ },
+ "verifier": {
+  "name": "fm-verifier",
+  "version": "0.1"
+ },
+ "environment": {
+  "python": "3.12.16",
+  "system": "Linux"
+ },
+ "project": {
+  "digest_before": "54f168e880a7055df30319b48e51ab6fdf7a6755d6486079597b61cfba4352d7",
+  "digest_after": "54f168e880a7055df30319b48e51ab6fdf7a6755d6486079597b61cfba4352d7",
+  "unchanged": true
+ },
+ "findings": [
+  {
+   "finding_id": "F-197a12011627",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "refuted",
+   "scope": "paramiko/agent.py:148",
+   "evidence": [
+    {
+     "id": "E-197a12011627",
+     "file": "paramiko/agent.py",
+     "line": 148,
+     "column": 8,
+     "file_sha256": "561e9dbb3f596598f8529853c358ff32c50ebebc6f28293fe0d672ad5a3afbdf",
+     "node": "except:\n    raise"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-197a12011627"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "refuted",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "refuted"
+     },
+     "reason": "le bloc ne contient que raise seul",
+     "evidence": [
+      "E-197a12011627"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-d104a11366a2",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "refuted",
+   "scope": "paramiko/agent.py:203",
+   "evidence": [
+    {
+     "id": "E-d104a11366a2",
+     "file": "paramiko/agent.py",
+     "line": 203,
+     "column": 8,
+     "file_sha256": "561e9dbb3f596598f8529853c358ff32c50ebebc6f28293fe0d672ad5a3afbdf",
+     "node": "except:\n    raise"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-d104a11366a2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "refuted",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "refuted"
+     },
+     "reason": "le bloc ne contient que raise seul",
+     "evidence": [
+      "E-d104a11366a2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-a1571e9e45b4",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "unresolved",
+   "scope": "paramiko/agent.py:231",
+   "evidence": [
+    {
+     "id": "E-a1571e9e45b4",
+     "file": "paramiko/agent.py",
+     "line": 231,
+     "column": 8,
+     "file_sha256": "561e9dbb3f596598f8529853c358ff32c50ebebc6f28293fe0d672ad5a3afbdf",
+     "node": "except:\n    return"
+    }
+   ],
+   "confidence": "Moyen",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-a1571e9e45b4"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "unresolved",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "chemins du bloc non demontrables",
+     "evidence": [
+      "E-a1571e9e45b4"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-6fe12430c171",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "paramiko/channel.py:139",
+   "evidence": [
+    {
+     "id": "E-6fe12430c171",
+     "file": "paramiko/channel.py",
+     "line": 139,
+     "column": 8,
+     "file_sha256": "3173be0b9762a72f10d12861f5c791f823cf88107eb2c4fff68220c3306143fa",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-6fe12430c171"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-6fe12430c171"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-6dc8e6b7f9ef",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "paramiko/client.py:360",
+   "evidence": [
+    {
+     "id": "E-6dc8e6b7f9ef",
+     "file": "paramiko/client.py",
+     "line": 360,
+     "column": 24,
+     "file_sha256": "fe3e9fb3f9d84bbea056291b1e6be73ced1beb2fa85d8b47596da5a89cf2a919",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-6dc8e6b7f9ef"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-6dc8e6b7f9ef"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-1b5bfef3f3c7",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "unresolved",
+   "scope": "paramiko/pkey.py:663",
+   "evidence": [
+    {
+     "id": "E-1b5bfef3f3c7",
+     "file": "paramiko/pkey.py",
+     "line": 663,
+     "column": 8,
+     "file_sha256": "74798af2b5a7c8298a60eb15e20d97badc20ecc82fb644a5b517f3f70a90a355",
+     "node": "except:\n    raise SSHException(\"Can't parse DEK-info in private key file\")"
+    }
+   ],
+   "confidence": "Moyen",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-1b5bfef3f3c7"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "unresolved",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "chemins du bloc non demontrables",
+     "evidence": [
+      "E-1b5bfef3f3c7"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-10008fb393f5",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "unresolved",
+   "scope": "paramiko/primes.py:121",
+   "evidence": [
+    {
+     "id": "E-10008fb393f5",
+     "file": "paramiko/primes.py",
+     "line": 121,
+     "column": 16,
+     "file_sha256": "e94bf47c5b1398827122732a78d86bcb0f63af3be0364b0a6c0ede7012348391",
+     "node": "except:\n    continue"
+    }
+   ],
+   "confidence": "Moyen",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-10008fb393f5"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "unresolved",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "chemins du bloc non demontrables",
+     "evidence": [
+      "E-10008fb393f5"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-58f75f6b4dab",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "paramiko/server.py:622",
+   "evidence": [
+    {
+     "id": "E-58f75f6b4dab",
+     "file": "paramiko/server.py",
+     "line": 622,
+     "column": 8,
+     "file_sha256": "9c9036788729ec5e56346d927be5fb2317abd5312fdd82d0f43cd81135e62314",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-58f75f6b4dab"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-58f75f6b4dab"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-7bcfa6732684",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "unresolved",
+   "scope": "paramiko/sftp_file.py:534",
+   "evidence": [
+    {
+     "id": "E-7bcfa6732684",
+     "file": "paramiko/sftp_file.py",
+     "line": 534,
+     "column": 8,
+     "file_sha256": "36055f0e1c71511845ac4aa788825080a43ac258024e0395bb91b041ccd6fe19",
+     "node": "except:\n    return 0"
+    }
+   ],
+   "confidence": "Moyen",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-7bcfa6732684"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "unresolved",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "chemins du bloc non demontrables",
+     "evidence": [
+      "E-7bcfa6732684"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-e82c23d6e746",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "paramiko/sftp_server.py:159",
+   "evidence": [
+    {
+     "id": "E-e82c23d6e746",
+     "file": "paramiko/sftp_server.py",
+     "line": 159,
+     "column": 16,
+     "file_sha256": "06c8624d29c3f0f5deafc55e244cfb77c69e446609ac404466202515a9305654",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-e82c23d6e746"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-e82c23d6e746"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-b91a52272ea8",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "unresolved",
+   "scope": "paramiko/transport.py:2183",
+   "evidence": [
+    {
+     "id": "E-b91a52272ea8",
+     "file": "paramiko/transport.py",
+     "line": 2183,
+     "column": 8,
+     "file_sha256": "41f13042dfb01e8705849aad17042d4fedc64002ae082260f979a05e350ef4a1",
+     "node": "except:\n    if self.sys.modules is not None:\n        raise"
+    }
+   ],
+   "confidence": "Moyen",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-b91a52272ea8"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "unresolved",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "chemins du bloc non demontrables",
+     "evidence": [
+      "E-b91a52272ea8"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-21840af31ad2",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_file.py:59",
+   "evidence": [
+    {
+     "id": "E-21840af31ad2",
+     "file": "tests/test_file.py",
+     "line": 59,
+     "column": 8,
+     "file_sha256": "d45dae85dc7e4f1ea5849cfa6f324981daaea444ab565f5b071dcdd5e3d88dcf",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-21840af31ad2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-21840af31ad2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-412ee43da249",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_file.py:67",
+   "evidence": [
+    {
+     "id": "E-412ee43da249",
+     "file": "tests/test_file.py",
+     "line": 67,
+     "column": 8,
+     "file_sha256": "d45dae85dc7e4f1ea5849cfa6f324981daaea444ab565f5b071dcdd5e3d88dcf",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-412ee43da249"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-412ee43da249"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-e2df4476fd50",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:185",
+   "evidence": [
+    {
+     "id": "E-e2df4476fd50",
+     "file": "tests/test_sftp.py",
+     "line": 185,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-e2df4476fd50"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-e2df4476fd50"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-7fcb8110f158",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:189",
+   "evidence": [
+    {
+     "id": "E-7fcb8110f158",
+     "file": "tests/test_sftp.py",
+     "line": 189,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-7fcb8110f158"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-7fcb8110f158"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-5905aca6cfc0",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:214",
+   "evidence": [
+    {
+     "id": "E-5905aca6cfc0",
+     "file": "tests/test_sftp.py",
+     "line": 214,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-5905aca6cfc0"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-5905aca6cfc0"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-ae5bcd2c87bf",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:218",
+   "evidence": [
+    {
+     "id": "E-ae5bcd2c87bf",
+     "file": "tests/test_sftp.py",
+     "line": 218,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-ae5bcd2c87bf"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-ae5bcd2c87bf"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-b41d71714503",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:445",
+   "evidence": [
+    {
+     "id": "E-b41d71714503",
+     "file": "tests/test_sftp.py",
+     "line": 445,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-b41d71714503"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-b41d71714503"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-cafd3491308a",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:449",
+   "evidence": [
+    {
+     "id": "E-cafd3491308a",
+     "file": "tests/test_sftp.py",
+     "line": 449,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-cafd3491308a"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-cafd3491308a"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-94c73308fdc2",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:453",
+   "evidence": [
+    {
+     "id": "E-94c73308fdc2",
+     "file": "tests/test_sftp.py",
+     "line": 453,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-94c73308fdc2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-94c73308fdc2"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-05902e3b9656",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:473",
+   "evidence": [
+    {
+     "id": "E-05902e3b9656",
+     "file": "tests/test_sftp.py",
+     "line": 473,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-05902e3b9656"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-05902e3b9656"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-afe4e9328665",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:523",
+   "evidence": [
+    {
+     "id": "E-afe4e9328665",
+     "file": "tests/test_sftp.py",
+     "line": 523,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-afe4e9328665"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-afe4e9328665"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-37df6b0df29e",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:527",
+   "evidence": [
+    {
+     "id": "E-37df6b0df29e",
+     "file": "tests/test_sftp.py",
+     "line": 527,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-37df6b0df29e"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-37df6b0df29e"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-df90b33ee535",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:531",
+   "evidence": [
+    {
+     "id": "E-df90b33ee535",
+     "file": "tests/test_sftp.py",
+     "line": 531,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-df90b33ee535"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-df90b33ee535"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-7cb1b24915cd",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp.py:722",
+   "evidence": [
+    {
+     "id": "E-7cb1b24915cd",
+     "file": "tests/test_sftp.py",
+     "line": 722,
+     "column": 12,
+     "file_sha256": "837e80f2821ecd6c7bc391d1c2984da39466fb617e6dc10f30ecb18ae8de47ff",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-7cb1b24915cd"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-7cb1b24915cd"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  },
+  {
+   "finding_id": "F-9c734c0dea94",
+   "rule": {
+    "id": "R1",
+    "version": "0.1"
+   },
+   "risk": "except nu : intercepte et retient KeyboardInterrupt ou SystemExit",
+   "status": "confirmed",
+   "scope": "tests/test_sftp_big.py:62",
+   "evidence": [
+    {
+     "id": "E-9c734c0dea94",
+     "file": "tests/test_sftp_big.py",
+     "line": 62,
+     "column": 16,
+     "file_sha256": "1acd0fad445ac70603bbe4b22ff6603c0329e0cf3c8e4989528bdb420ecd5f9a",
+     "node": "except:\n    pass"
+    }
+   ],
+   "confidence": "Élevé",
+   "limits": [
+    "Motif etabli par analyse statique seule."
+   ],
+   "history": [
+    {
+     "from": "observed",
+     "to": "qualified",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "control",
+      "id": "fm-control"
+     },
+     "reason": "champs requis presents",
+     "evidence": [
+      "E-9c734c0dea94"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    },
+    {
+     "from": "qualified",
+     "to": "confirmed",
+     "requester": "fm-detector",
+     "validator": {
+      "kind": "deterministic",
+      "id": "fm-verifier",
+      "name": "fm-verifier",
+      "version": "0.1",
+      "config": "defaut",
+      "result": "confirmed"
+     },
+     "reason": "le bloc ne contient que pass",
+     "evidence": [
+      "E-9c734c0dea94"
+     ],
+     "date": "2026-12-23T23:25:40+00:00"
+    }
+   ],
+   "refused": []
+  }
+ ],
+ "analysis_failures": [],
+ "declared_limits": [
+  "Alias de eval (e = eval) non detecte.",
+  "Detecteur et verificateur partagent le meme analyseur AST.",
+  "Aucune analyse de flux entre fonctions ou fichiers."
+ ],
+ "complete": true
+}
