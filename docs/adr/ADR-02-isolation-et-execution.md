@@ -74,17 +74,17 @@ La permission désigne la capacité fonctionnelle nécessaire.
 
 ADR-02 utilise exclusivement le catalogue canonique défini par l'Addendum normatif v0.1 :
 
-- "project.read" ;
-- "project.inspect" ;
-- "execution.local" ;
-- "execution.network" ;
-- "resource.external" ;
-- "experiment.create" ;
-- "experiment.modify" ;
-- "project.modify" ;
-- "patch.apply" ;
-- "migration.execute" ;
-- "publication.execute".
+- "project.read"
+- "project.inspect"
+- "execution.local"
+- "execution.network"
+- "resource.external"
+- "experiment.create"
+- "experiment.modify"
+- "project.modify"
+- "patch.apply"
+- "migration.execute"
+- "publication.execute"
 
 ADR-02 NE DOIT PAS introduire de clés alternatives ou concurrentes.
 
