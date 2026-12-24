@@ -1,0 +1,52 @@
+{
+ "schema_version": "0.1",
+ "evidence_id": "E2E-PHASE0-PSF-REQUESTS",
+ "evidence_type": "rapport_analyse_statique",
+ "source": {
+  "outil": "ForgeMind prototype phase 0",
+  "moteur": {
+   "name": "fm-detector",
+   "version": "0.1"
+  },
+  "verificateur": {
+   "name": "fm-verifier",
+   "version": "0.1"
+  },
+  "empreinte_code": "b2d3f31bb2827cbfda932e841c50a7b6e0816770df8680aba5783c924a816b41"
+ },
+ "scope": "https://github.com/psf/requests@76dfda3dbbe33933fa68700320ad889a3b97aa6a (37 fichiers .py)",
+ "collected_at": "2026-12-23T23:28:40Z",
+ "integrity_status": "intact",
+ "reproducibility_status": "reproducible",
+ "confidence_level": "n/a",
+ "confidence_justification": "verification deterministe par fm-verifier 0.1 (constats confirmes/refutes) ; statuts 'unresolved' conserves sans conclusion forcee (ADR-01 §7.4)",
+ "limitations": [
+  "motif etabli par analyse AST statique seule (pas d'execution du code analyse)",
+  "absence de constat != preuve d'absence (ADR-01 §6.3)",
+  "c16 alias d'eval non detecte ; c17 fichiers non conformes signales en echec",
+  "l'empreinte du prototype lie le code par hash, le code source reste chez l'auteur"
+ ],
+ "contexte_adr02": {
+  "operation": "analyse statique en lecture seule sur copie temporaire",
+  "permissions": [
+   "project.read",
+   "project.inspect"
+  ],
+  "garanties": [
+   "aucune execution du code analyse",
+   "reseau utilise uniquement pour git clone",
+   "rapport ecrit hors du projet analyse",
+   "digest avant/apres pour prouver l'absence de modification"
+  ],
+  "mode": "read_only"
+ },
+ "controle_sorties": {
+  "decision": "conservation autorisee",
+  "occurrences": 0
+ },
+ "content_reference": [
+  "rapport.json",
+  "stdout.log",
+  "resume.md"
+ ]
+}

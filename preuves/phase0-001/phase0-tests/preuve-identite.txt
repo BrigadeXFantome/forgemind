@@ -1,0 +1,7 @@
+Preuve d'identite — reproduction de la suite des 17 cas
+Commande : python3 run_tests.py (environnement d'execution Z.ai, Linux, Python 3.12.16)
+Comparaison avec le fichier resultats.txt enregistre par l'auteur :
+  diff resultats.auteur.txt suite-17.log -> vide (0 difference)
+SHA-256 resultats.auteur.txt : 3a8c31cfa6487e4f9943d4128ff3c31f1e7dfd50aabe3fef296a85264d3fe284
+SHA-256 suite-17.log         : 3a8c31cfa6487e4f9943d4128ff3c31f1e7dfd50aabe3fef296a85264d3fe284
+Verdict : sorties identiques octet par octet — reproduction confirmee.

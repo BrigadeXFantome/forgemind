@@ -1,0 +1,139 @@
+{
+ "schema_version": "0.1",
+ "manifeste_version": "1.1",
+ "evidence_id": "E2E-PHASE0-001",
+ "description": "Preuves d'execution de bout en bout du prototype ForgeMind phase 0",
+ "collecte_le": "2026-12-23T23:28:40Z",
+ "mis_a_jour_le": "2026-12-24T00:00:22Z",
+ "executant": {
+  "agent": "Z.ai (GLM)",
+  "compte_github": "BrigadeXFantome",
+  "commanditaire": "auteur de ForgeMind"
+ },
+ "prototype": {
+  "fichiers": {
+   "forgemind.py": "63db85de3c5544b9652446a66977456eebcfa605e2e5971399aa20794770fa14",
+   "detector.py": "27c4ea5c85d39c1735d51f7544a976222a8246a53f6b519160e3f51ce06fe002",
+   "verifier.py": "ec8d192e359d5e1206761500b0e80ee6fd78aa767164c699c9b57612ed4188b5",
+   "transitions.py": "de00c34416eb0c4ff5b1ae202a9d31eeafe80a6926f098278de76b1b30165686",
+   "run_tests.py": "65950cc3888098b9ad97ddee613a1a653e3578faca72f1dac3970c401d954018",
+   "expected.json": "93e2e13ab311452ef7d695819f57af1057742913e6a2f38ed9e461d1371fc714",
+   "make_cases.py": "5d3a46fc5de47743a1514ec61d4868aff78af8244ba375b4361bccf16db1b414"
+  },
+  "empreinte_globale": "b2d3f31bb2827cbfda932e841c50a7b6e0816770df8680aba5783c924a816b41",
+  "note": "v1.1 : le code source est desormais publie dans ce depot (voir prototype.republication) ; les empreintes v1.0 ci-dessus restent inchangees",
+  "convention_chemins_v1_0": "noms de fichiers, relatifs a prototype/phase0/",
+  "republication": {
+   "decision": "integration du code source dans le depot, autorisee par l'auteur",
+   "decide_le": "2026-12-24",
+   "localisation": "prototype/phase0/ (racine du depot)",
+   "archive_source": {
+    "nom": "ForgeMind_prototype_phase0.zip",
+    "sha256": "6b6dca9476321e4c4134552a61ca8f9e50572bf6c2c3054bc67e89d7792eb34e",
+    "fichiers": 27,
+    "octets": 18972,
+    "extraction": "byte-identique (chaque fichier verifie contre le contenu de l'archive)"
+   },
+   "fichiers_complets": {
+    "prototype/phase0/README.md": "86326eedba886226811371cfe74516fa708f7aff84a318b2b0c3edf619eb97b8",
+    "prototype/phase0/cases/c01/sample.py": "12fe03e64efa4f7f38a283bdd3574955648cf4af040673469d2507d9504cc1db",
+    "prototype/phase0/cases/c02/sample.py": "5f37ba7869fe6660f6bcb234a664d3b3e42cd265c96c3a9b1895e6606dc1d1b8",
+    "prototype/phase0/cases/c03/sample.py": "708ba7d503498388a6c720d7740b8c49b3145744d702c9bbe401c0ea065bf2f9",
+    "prototype/phase0/cases/c04/sample.py": "6c61e947903735d1aff17a1b1be13baaaae1ed98e93242cb647bcba131713f7a",
+    "prototype/phase0/cases/c05/sample.py": "01656066598ad105ff67826f0e5a5d5e2ee3b347dddfd9673d76a3739cd0ce58",
+    "prototype/phase0/cases/c06/sample.py": "0b1dc5df74fec1969c59beb8f0a62e19b34e6c0d10286eaa5bf76071f903d3b9",
+    "prototype/phase0/cases/c07/sample.py": "66443f022dac6614392b4cfb300428f2be82180bae520e38986aa1a012cfb95e",
+    "prototype/phase0/cases/c08/sample.py": "93735581b94e996164bfa75f2db4e87808cc85c26a0d5c4b22c1eb9b34a3e799",
+    "prototype/phase0/cases/c09/sample.py": "19ab65782da0e6371512c03b2729024f2337fbc91a9d155354b06e781e3d8878",
+    "prototype/phase0/cases/c10/sample.py": "755ad78fb8b93de7e49c758d0f21f4dbe06559c45519eee2728b6cb7f2ed8602",
+    "prototype/phase0/cases/c11/sample.py": "cfff7d6cb4b71eef8f9b6579d4e9a2078c1207077c9939ca863f52c17229fd43",
+    "prototype/phase0/cases/c12/sample.py": "cfff7d6cb4b71eef8f9b6579d4e9a2078c1207077c9939ca863f52c17229fd43",
+    "prototype/phase0/cases/c13/sample.py": "9fd6f87ccdeaa136fd845d38898a4d6c3c89ef2a3b1be486611e4e01229df26a",
+    "prototype/phase0/cases/c14/sample.py": "8ed9f347afc9c3b57148270b884b4e7c94ecf6aeff2758f36d7cf758ea1936e3",
+    "prototype/phase0/cases/c15/sample.py": "3831fde3fdc315f267d1dd91cde757c5b8522a9be5b2a6a3d521990886ede618",
+    "prototype/phase0/cases/c16/sample.py": "3a1df19a50da483c619c580c68c273c08ac564b23ea8457c2f1e0867003e658f",
+    "prototype/phase0/cases/c17/sample.py": "3044fdb478dc9d4a8113b715662e07eaa24063ef53078adb64b39e6cabfa4eaf",
+    "prototype/phase0/detector.py": "27c4ea5c85d39c1735d51f7544a976222a8246a53f6b519160e3f51ce06fe002",
+    "prototype/phase0/expected.json": "93e2e13ab311452ef7d695819f57af1057742913e6a2f38ed9e461d1371fc714",
+    "prototype/phase0/forgemind.py": "63db85de3c5544b9652446a66977456eebcfa605e2e5971399aa20794770fa14",
+    "prototype/phase0/make_cases.py": "5d3a46fc5de47743a1514ec61d4868aff78af8244ba375b4361bccf16db1b414",
+    "prototype/phase0/reports.json": "013a29e43b5cffe360de8e5102e5ea938290850c131e02e0abdbb7f8ad29d522",
+    "prototype/phase0/resultats.txt": "3a8c31cfa6487e4f9943d4128ff3c31f1e7dfd50aabe3fef296a85264d3fe284",
+    "prototype/phase0/run_tests.py": "65950cc3888098b9ad97ddee613a1a653e3578faca72f1dac3970c401d954018",
+    "prototype/phase0/transitions.py": "de00c34416eb0c4ff5b1ae202a9d31eeafe80a6926f098278de76b1b30165686",
+    "prototype/phase0/verifier.py": "ec8d192e359d5e1206761500b0e80ee6fd78aa767164c699c9b57612ed4188b5"
+   },
+   "empreinte_globale_complete": "7c3821359e73feb4a328539213fbba1a6b07735b23654ccc4692378f8d80ed8f",
+   "methode": "SHA-256 de la serialization JSON du dictionnaire, meme mecanique que empreinte_globale v1.0",
+   "convention_chemins": "relatifs a la racine du depot"
+  }
+ },
+ "chaine": [
+  "suite-17-cas : reproduction locale, sortie identique a resultats.txt de l'auteur",
+  "clone git epingle des cibles (2 temoins : negatif + positif)",
+  "execution forgemind.py en lecture seule (code retour 0, projet inchange)",
+  "controle des sorties (motifs de secrets) avant conservation",
+  "manifeste SHA-256 de tous les artefacts",
+  "publication via branche dediee + PR fusionnee (ancre d'integrite)",
+  "v1.1 : integration byte-identique du code source (prototype/phase0/) et extension du controle des sorties a l'arbre complet du depot"
+ ],
+ "controle_sorties": {
+  "controle": "motifs de secrets/jetons sur journaux et rapports publies",
+  "patterns": [
+   "jeton GitHub",
+   "fine-grained PAT GitHub",
+   "cle d'acces AWS",
+   "cle privee",
+   "paire identifiant/valeur"
+  ],
+  "fichiers_controles": [
+   "README.md",
+   "manifeste.json",
+   "phase0-tests/preuve-identite.txt",
+   "phase0-tests/suite-17.log",
+   "analyses/paramiko/stdout.log",
+   "analyses/paramiko/meta.json",
+   "analyses/paramiko/rapport.json",
+   "analyses/paramiko/resume.md",
+   "analyses/psf-requests/stdout.log",
+   "analyses/psf-requests/meta.json",
+   "analyses/psf-requests/rapport.json",
+   "analyses/psf-requests/resume.md"
+  ],
+  "occurrences": [],
+  "decision": "conservation autorisee"
+ },
+ "controle_sorties_v1_1": {
+  "fichier": "integration-source/controle-secrets.json",
+  "perimetre": "arbre complet du depot avant publication (code source et documents inclus)",
+  "occurrences": 0,
+  "decision": "conservation autorisee"
+ },
+ "fichiers": {
+  "README.md": "7d46a17897ae7ecdc4f74dba3372ce92394ccd4fad6f9fa03ac60ac3a8cccf95",
+  "analyses/paramiko/meta.json": "007f072644ccfd37f8fc4fc1c501a38a5d9eb7a35e8beb877ef830702329ff70",
+  "analyses/paramiko/rapport.json": "862c98a0fab6fc111ecb5badafe4e3b40996e9b7f0925ae6445e37d5bc966e63",
+  "analyses/paramiko/resume.md": "df4992c4421a872d8f1095b796d56198a4706737a010edbaf62786fcbdfa8a89",
+  "analyses/paramiko/stdout.log": "e66712097d3d68093023029dc9c923d98f0380ba67d7b282e11d434f9b20f658",
+  "analyses/psf-requests/meta.json": "12d87a958d9e9d4d64074e53abed89af412ec5576a710dde33ec233e9b311f6b",
+  "analyses/psf-requests/rapport.json": "d8f655e03aff790e8f5c9eaacf1b5478e5f016d9c94e04ba086dc4354e4182a0",
+  "analyses/psf-requests/resume.md": "c66c0ee2029ca6dc34c69be96f834394111fcfdda3484dd1b42dd15320f77ed6",
+  "analyses/psf-requests/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase0-tests/preuve-identite.txt": "79b087b09e593223d66c68cfc52ffe9dad52321c9c509e978571cab1b5c3f6a9",
+  "phase0-tests/suite-17.log": "3a8c31cfa6487e4f9943d4128ff3c31f1e7dfd50aabe3fef296a85264d3fe284"
+ },
+ "fichiers_ajoutes_v1_1": {
+  "integration-source/README.md": "7aa4422afadc810cbcd2cfb069d6a63053ef030d64a19ef1749717af56c54404",
+  "integration-source/controle-secrets.json": "fa241cdf66e1b14a6a6022b55ccddc90689e5c3222a979fb91b6a5e83d1199dc",
+  "integration-source/verifier_manifeste.py": "a33e398f55abf6e90fd2185ca5f7325ce0773e946682b61541aea4bef2b9b41b"
+ },
+ "modifications_v1_1": {
+  "README.md": {
+   "hash_v1_0": "e23d9c6d8874f2439395f5bc5cc20615f9d9ef26add1a17b1174ce1c1b1e6339",
+   "hash_v1_1": "7d46a17897ae7ecdc4f74dba3372ce92394ccd4fad6f9fa03ac60ac3a8cccf95",
+   "motif": "publication du code source decidee par l'auteur (v1.1) : points 1 et 5 de la chaine et prerequis mis a jour, bloc note v1.1 ajoute, structure completee ; aucun artefact de resultat modifie"
+  },
+  "_note": "manifeste.json est remplace par la v1.1 (auto-exclu de son propre hash) ; l'empreinte du paquet v1.0 est conservee dans l'archive v1.0 distribuee (ForgeMind_preuves_e2e_phase0.zip, SHA-256 834dbd376efd126fb68b38f916b6e2b6e3df323a5ff47c562d46686b8182e95f)"
+ },
+ "ancre_auto": "manifeste.json ne peut pas contenir son propre hash ; son integrite est ancree par le commit de publication (PR fusionnee) ou l'archive distribuee"
+}

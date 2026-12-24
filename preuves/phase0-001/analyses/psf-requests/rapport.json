@@ -1,0 +1,27 @@
+{
+ "engine": {
+  "name": "fm-detector",
+  "version": "0.1"
+ },
+ "verifier": {
+  "name": "fm-verifier",
+  "version": "0.1"
+ },
+ "environment": {
+  "python": "3.12.16",
+  "system": "Linux"
+ },
+ "project": {
+  "digest_before": "cfe28540875216d66999887a7a77454ed511695cca191b0083753c403785ae0e",
+  "digest_after": "cfe28540875216d66999887a7a77454ed511695cca191b0083753c403785ae0e",
+  "unchanged": true
+ },
+ "findings": [],
+ "analysis_failures": [],
+ "declared_limits": [
+  "Alias de eval (e = eval) non detecte.",
+  "Detecteur et verificateur partagent le meme analyseur AST.",
+  "Aucune analyse de flux entre fonctions ou fichiers."
+ ],
+ "complete": true
+}
