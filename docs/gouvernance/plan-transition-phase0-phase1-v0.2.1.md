@@ -7,9 +7,11 @@
 | Projet | ForgeMind — dépôt `BrigadeXFantome/forgemind` |
 | Version du document | v0.2.1 (corrective) |
 | Date | 25 décembre 2026 |
-| Statut | **Proposé** — en attente de validation formelle par le propriétaire |
-| Chemin cible (si validé) | `docs/gouvernance/plan-transition-phase0-phase1-v0.2.1.md` |
+| Statut | **Validé** — validation formelle par le propriétaire le 25 décembre 2026 (chronologie des décisions : §1.1) |
+| Chemin cible | `docs/gouvernance/plan-transition-phase0-phase1-v0.2.1.md` |
 | Autorisation de production | Feu vert conditionnel du propriétaire (25 décembre 2026) : rédaction et soumission pour revue critique, uniquement. La présente version corrective est produite dans le même cadre. |
+| Autorisation d'intégration (étape A) | Instruction du propriétaire du 25 décembre 2026 : intégration documentaire du présent plan et de l'étape A (§3) préparée sur la branche dédiée `etape-a/corpus-documentaire-v0.1`, **sans fusion**. La création de la PR, la fusion et la publication restent des décisions distinctes du propriétaire. |
+| Harmonisation documentaire | Instruction du propriétaire du 26 décembre 2026 : statut et chronologie des autorisations mis en cohérence avec les décisions intervenues (en-tête, §1.1) — sans changement d'identifiant, de version, de contenu décisionnel ni de périmètre. |
 
 ## Historique des versions
 
@@ -25,12 +27,18 @@ Ce document définit le chemin ordonné et vérifiable entre la phase 0 (publié
 
 ### 1.1 Portée exacte du feu vert
 
-La version v0.2, et la présente correction v0.2.1, sont produites en vertu d'un feu vert conditionnel du propriétaire (25 décembre 2026) qui autorise **uniquement leur rédaction et leur soumission pour revue critique**. Ce feu vert n'autorise pas :
+La version v0.2, et la présente correction v0.2.1, sont produites en vertu d'un feu vert conditionnel du propriétaire (25 décembre 2026) qui autorise **uniquement leur rédaction et leur soumission pour revue critique**. Ce feu vert initial n'autorisait pas :
 
 - la modification du dépôt ForgeMind (branche, commit, push, fusion) ;
 - la publication ou la fusion du présent plan ;
 - l'intégration effective des six documents v0.1 ;
 - le développement de M1.
+
+**Décisions ultérieures du propriétaire, distinctes du feu vert initial :**
+
+1. **Validation formelle du plan v0.2.1** (25 décembre 2026). Valider le plan n'autorise, à lui seul, que son intégration documentaire selon la procédure du §3.
+2. **Préparation de l'étape A** (25 décembre 2026) : intégration documentaire du présent plan et de l'étape A (§3 — six documents v0.1 byte-identiques, manifeste documentaire, outil de contrôle) sur la branche dédiée `etape-a/corpus-documentaire-v0.1`, **sans fusion**. Cette autorisation de préparation ne couvre ni la création de la pull request, ni la fusion, ni la publication, ni le démarrage du développement de M1 ; ces décisions restent distinctes (annexe B).
+3. **Harmonisation documentaire du présent plan** (26 décembre 2026) : mise en cohérence du statut et de la chronologie des autorisations avec les décisions intervenues — sans changement d'identifiant, de version, de contenu décisionnel ni de périmètre.
 
 Valider un plan de travail ne signifie pas autoriser son exécution. La séquence décrite en annexe B ne sera exécutée qu'étape par étape, chaque étape faisant l'objet d'une autorisation explicite et distincte du propriétaire. Aucune autorisation permanente n'est déduite du présent document.
 
@@ -273,4 +281,4 @@ Ordre retenu par le propriétaire. Chaque étape requiert une autorisation d'ex�
 | 7 | Étape D : comparaison technique strictement bornée | Note comparative validée |
 | 8 | Présentation du dossier M1 et décision explicite avant implémentation | Feu vert M1 du propriétaire |
 
-Le présent document reste une proposition. Sa validation n'autoriserait, à elle seule, que son intégration documentaire selon la procédure du §3 ; chaque étape ultérieure fera l'objet d'une autorisation distincte du propriétaire. La v0.2.1 est une correction ciblée : elle ne modifie ni l'architecture ni l'ordre d'exécution retenus en v0.2.
+Le présent document est validé par le propriétaire le 25 décembre 2026. Sa validation n'autorise, à elle seule, que son intégration documentaire selon la procédure du §3 ; chaque étape ultérieure fera l'objet d'une autorisation distincte du propriétaire. La v0.2.1 est une correction ciblée : elle ne modifie ni l'architecture ni l'ordre d'exécution retenus en v0.2 ; l'harmonisation documentaire du 26 décembre 2026 ne modifie ni l'identifiant, ni la version, ni les décisions.
