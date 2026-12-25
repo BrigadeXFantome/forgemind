@@ -284,7 +284,7 @@ Tests| Couverture ciblée, qualité des assertions, tests instables| Une couvert
 Performance| Benchmarks reproductibles, p95/p99, consommation CPU et mémoire| Bruit environnemental et variabilité matérielle.
 Portabilité| Matrices d'exécution par système, architecture et runtime| Divergences silencieuses de comportement entre environnements.
 Documentation| Cohérence code/spécification, fraîcheur, couverture d'API| Une documentation peut être présente mais obsolète ou trompeuse.
-Évolutivité| Compatibilité ascendante, impact des changements| Rétrocompatibilité non testée sur les données existantes.
+Évolutivité| Compatibilité ascendante, impact des changages| Rétrocompatibilité non testée sur les données existantes.
 Observabilité| Corrélation journaux/traces/métriques, temps de diagnostic| Un volume excessif de journaux peut masquer les signaux utiles.
 Résilience| Tests d'interruption, reprise partielle, restauration| Une restauration non testée en conditions représentatives reste une hypothèse.
 Maîtrise des dépendances| Inventaire/SBOM, vulnérabilités, licences, provenance et maintenance amont| Les dépendances transitives et dépôts abandonnés peuvent être négligés.
@@ -340,7 +340,7 @@ En particulier :
 
 ID| Lacune ou écart identifié| Impact potentiel| Décision ou traitement proposé
 GAP-01| Documentation et Observabilité ne figurent pas explicitement parmi les huit domaines initiaux d'audit.| Évaluation incomplète de deux dimensions de qualité.| Les suivre comme domaines complémentaires dans cette matrice ; décider ultérieurement de leur intégration formelle.
-GAP-02| Les risques liés aux dépendances ne sont pas suffisamment différenciés.| Confusion entre risque de sécurité, risque juridique et risque de pérennité.| Définir quatre familles : sécurité, juridique, chaîne d'approvisionnement et pérennité.
+GAP-02| Les risques liés aux dépendances ne sont pas suffisamment différenciés.| Confusion entre risque de sécurité, risque juridique et risque de périméité.| Définir quatre familles : sécurité, juridique, chaîne d'approvisionnement et pérennité.
 GAP-03| Le schéma minimal partagé des preuves entre moteurs et agents est défini au niveau conceptuel, mais sa réalisation et sa validation restent à établir.| Incompatibilités entre producteurs et consommateurs de preuves, conclusions difficiles à arbitrer ou à reproduire.| S'appuyer sur le cadre de preuve défini par ADR-01 ; réaliser, intégrer et valider le schéma partagé.
 GAP-04| Les mécanismes techniques d'isolation et de dégradation maîtrisée doivent encore être implémentés et validés dans des environnements aux ressources limitées.| Exécution insuffisamment maîtrisée ou refus excessif de capacités.| S'appuyer sur les principes normatifs et ADR-02 ; définir, implémenter et tester les mécanismes de dégradation, d'isolation et de reprise.
 GAP-05| Les familles de statuts et leurs distinctions conceptuelles sont définies, mais leur cohérence d'implémentation et leur intégration restent à vérifier.| Confusion entre constats, recommandations, expérimentations, autorisations, applications et vérifications.| S'appuyer sur le catalogue canonique et l'Addendum normatif ; vérifier les transitions, les usages et leur intégration dans les composants concernés.
@@ -454,7 +454,7 @@ ADR-02 — Isolation et exécution| Exécution contrôlée, permissions, limites
 ADR-03 — Persistance et registre central| Persistance, cohérence, reprise et évolution des données.
 ADR-04 — Orchestration IA et collaboration des agents| Gouvernance de l'orchestration, collaboration, indépendance fournisseur et vérification des résultats.
 
-Ces relations constituent des orientations de travail et ne préjugent pas des décisions techniques qui seront prées dans les ADR.
+Ces relations constituent des orientations de travail et ne préjugent pas des décisions techniques qui seront prises dans les ADR.
 
 Les intitulés indiqués correspondent aux intitulés documentaires de référence retenus pour les travaux de consolidation. Leur mention ne vaut pas, à elle seule, acceptation formelle des documents concernés.
 
