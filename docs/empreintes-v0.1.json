@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.1",
+  "manifeste_version": "1.0",
+  "description": "Manifeste documentaire du corpus v0.1 : empreintes SHA-256 des huit documents v0.1 et ancre de provenance (plan de transition v0.2.1, section 3, etape A)",
+  "cree_le": "2026-12-25",
+  "executant": {
+    "agent": "Z.ai (GLM)",
+    "compte_github": "BrigadeXFantome",
+    "commanditaire": "auteur de ForgeMind"
+  },
+  "algorithme": "sha256",
+  "convention_chemins": "chemins relatifs a la racine du depot",
+  "provenance": {
+    "archive": "ForgeMind_v0.1_corrige.zip",
+    "archive_sha256": "4190b838e1acda5ab6295f370b5d261615b9d13a24d092944d5063dd0a245f03",
+    "ancrage_documente": "preuves/phase0-001/integration-source/README.md"
+  },
+  "statut_documents": "Statut inchange pour les huit documents : « Proposé — consolidé, en attente d'acceptation formelle » ; l'integration ne vaut pas acceptation",
+  "documents": [
+    {
+      "source": "ForgeMind — ADR-01 Preuves & traçabilité v0.1",
+      "chemin": "docs/adr/ADR-01-preuves-et-tracabilite.md",
+      "octets": 15102,
+      "sha256": "047568659711d8b6a5e1b6c5f40ef22475c0c35d58f3a1477eec68d50ceb07cd",
+      "integration": "phase 0 (PR #1, commit de fusion 4fad741)"
+    },
+    {
+      "source": "ForgeMind — ADR-02 Isolation & exécution v0.1",
+      "chemin": "docs/adr/ADR-02-isolation-et-execution.md",
+      "octets": 18699,
+      "sha256": "a4ce0ad8977d650af09b8f2eab7d9e71a716d5eef6242554aa5ffc4e1cd698db",
+      "integration": "phase 0 (PR #1, commit de fusion 4fad741)"
+    },
+    {
+      "source": "ForgeMind — ADR-03 — Persistance & registre central",
+      "chemin": "docs/adr/ADR-03-persistance-et-registre-central.md",
+      "octets": 30543,
+      "sha256": "4945247019dbd74479bcb0dc0239050441bd4ab13fa695428d792edcd0df4e0e",
+      "integration": "etape A (presente integration)"
+    },
+    {
+      "source": "ForgeMind — ADR-04 — Orchestration IA & collaboration des agents",
+      "chemin": "docs/adr/ADR-04-orchestration-ia-et-collaboration-des-agents.md",
+      "octets": 42770,
+      "sha256": "55b611b6acdde3be9a96b3c7dae370598062e32f75b37f761f3eb96ac63de08a",
+      "integration": "etape A (presente integration)"
+    },
+    {
+      "source": "ForgeMind — Addendum normatif v0.1",
+      "chemin": "docs/reference/addendum-normatif-v0.1.md",
+      "octets": 23527,
+      "sha256": "52a470b34e89dd3b63dbbed329a38b86646f9e97135a42c2afbd8d2b247d725b",
+      "integration": "etape A (presente integration)"
+    },
+    {
+      "source": "Référence normative — Catalogue canonique des statuts v0.1",
+      "chemin": "docs/reference/catalogue-canonique-des-statuts-v0.1.md",
+      "octets": 6782,
+      "sha256": "e4caf659dbad1e863bec8eeccaf638b514b82eb5048f403f55ec21fbd5bf7b27",
+      "integration": "etape A (presente integration)"
+    },
+    {
+      "source": "ForgeMind — Matrice de traçabilité v0.1",
+      "chemin": "docs/reference/matrice-de-tracabilite-v0.1.md",
+      "octets": 29388,
+      "sha256": "f015c0e4053eeecc2c8bf702d455092ab2af79a17e6f1a3b8a20f4b65dc26c95",
+      "integration": "etape A (presente integration)"
+    },
+    {
+      "source": "ForgeMind — Dossier fondateur — Version 0.1",
+      "chemin": "docs/vision/dossier-fondateur-v0.1.md",
+      "octets": 46472,
+      "sha256": "f77643c03ebfa1a9e6a0a399c3b171e063e5132d34f480524b4878454939fe2b",
+      "integration": "etape A (presente integration)"
+    }
+  ],
+  "verification": {
+    "procedure": "Pour chacun des huit documents : comparaison du SHA-256 du fichier integre avec l'empreinte du present manifeste ; avec --archive, comparaison octet par octet du fichier integre avec la source extraite de l'archive ancore",
+    "outil": "docs/verifier_empreintes.py",
+    "usage": "python3 docs/verifier_empreintes.py [--archive ForgeMind_v0.1_corrige.zip]",
+    "resultat_attendu": "tableau des huit chemins avec statut OK/ECART, code retour 0/1",
+    "distinct_de": "controle historique preuves/phase0-001/integration-source/verifier_manifeste.py (48 empreintes, paquet de preuves phase 0)"
+  },
+  "ancre": "Le present manifeste n'enregistre pas sa propre empreinte ; il est ancre par le commit de fusion de la PR de l'etape A, selon le meme mecanisme que le manifeste des preuves"
+}
